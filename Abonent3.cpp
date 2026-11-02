@@ -153,10 +153,9 @@ public:
 	const Abonent& operator[](size_t i) const { return data[i]; }
 
 	AbonentBase& operator=(const AbonentBase& other) {
-		if (this != &other) data = other.data;
-		return *this;
+		if (this != other) data = data.ot
 	}
-
+	
 	friend std::ostream& operator<<(std::ostream& os, const AbonentBase& b) {
 		if (b.data.empty()) { os << "Список пуст.\n"; return os; }
 		for (const auto& a : b.data) os << a << "\n";
